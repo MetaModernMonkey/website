@@ -1,5 +1,18 @@
 [
   {
+    "id": "pulsar",
+    "name": "Pulsar Workouts",
+    "description": "Workout routines built around you",
+    "tags": [
+      "app"
+    ],
+    "screenshot": "/screenshots/pulsar-workouts.png",
+    "link": "https://pulsarworkouts.app",
+    "comingSoon": false,
+    "created": "2024-05-10",
+    "updated": "2027-01-01"
+  },
+  {
     "id": "oregon-trail-cards",
     "name": "Oregon Trail Cards",
     "description": "Head west, die of dysentery: card edition",
@@ -36,19 +49,6 @@
     "link": "https://spotifun.metamodernmonkey.com",
     "comingSoon": true,
     "created": "2024-03-22",
-    "updated": "2025-12-08"
-  },
-  {
-    "id": "pulsar",
-    "name": "Pulsar",
-    "description": "Personalized workouts simplified",
-    "tags": [
-      "app"
-    ],
-    "screenshot": "/screenshots/pulsar.png",
-    "link": "https://pulsar.metamodernmonkey.com",
-    "comingSoon": true,
-    "created": "2024-05-10",
     "updated": "2025-12-08"
   },
   {
